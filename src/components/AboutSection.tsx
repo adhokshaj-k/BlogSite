@@ -54,6 +54,15 @@ export function AboutSection({ variant = "home" }: Props) {
           >
             Hack the Box
           </a>
+          <span className="text-outline-variant">·</span>
+          <a
+            className="text-primary hover:underline underline-offset-4 transition-colors"
+            href={siteConfig.moreabtme}
+            rel="noreferrer"
+            target="_blank"
+          >
+            More About me!
+          </a>
           { 
           /*<a
             className="hover:text-on-surface transition-colors"
@@ -119,6 +128,15 @@ export function AboutSection({ variant = "home" }: Props) {
             target="_blank"
           >
             Hack the Box
+          </a>
+          <span className="text-outline-variant">·</span>
+          <a
+            className="text-primary hover:underline underline-offset-4 transition-colors"
+            href={siteConfig.moreabtme}
+            rel="noreferrer"
+            target="_blank"
+          >
+            More About me!
           </a>
           { 
           /*<a

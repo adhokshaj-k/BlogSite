@@ -43,6 +43,15 @@ export function Footer() {
           >
             Hack the Box
           </a>
+          <span className="text-outline-variant">·</span>
+          <a
+            className="hover:text-primary transition-colors"
+            href={siteConfig.moreabtme}
+            rel="noreferrer"
+            target="_blank"
+          >
+            More About me!
+          </a>
         </div>
       </div>
     </footer>
