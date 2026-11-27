@@ -11,23 +11,23 @@ export default function HomePage() {
   return (
     <div className="flex flex-col w-full">
       <div className="w-full max-w-[700px] mx-auto px-margin md:px-margin-desktop py-space-xl flex flex-col gap-space-xl">
-        {/* <header className="flex flex-col gap-space-sm pt-space-md">
-          <div className="flex items-baseline justify-between gap-space-md">
-            <h1 className="font-headline-lg text-headline-lg text-on-surface tracking-tight">
-              {siteConfig.name}
-            </h1>
-            <span className="font-label-mono text-label-mono text-on-surface-variant/80 uppercase">
-              0x00 · Index
-            </span>
-          </div>
-          <p className="font-body-lg text-body-lg text-on-surface-variant font-normal leading-relaxed">
-            {siteConfig.description}
-          </p>
-          <div className="flex items-center gap-space-xs font-label-mono text-label-mono text-outline pt-space-xs">
-            <span className="inline-block w-1.5 h-1.5 rounded-full bg-primary/70" />
-            <span>{siteConfig.tagline}</span>
-          </div>
-        </header> */}
+        {
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    }
 
         <section className="flex flex-col">
           <div className="flex items-baseline justify-between pb-space-md">
@@ -71,7 +71,7 @@ export default function HomePage() {
             Research Focus · 2026
           </div>
           <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
-            
+
           </p>
         </div>
 

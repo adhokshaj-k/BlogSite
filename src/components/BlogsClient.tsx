@@ -53,17 +53,17 @@ export function BlogsClient({ posts, tags }: Props) {
   return (
     <div className="w-full max-w-[720px] mx-auto px-margin md:px-0 py-space-xl">
       <header className="flex flex-col gap-space-sm mb-space-xl">
-        {/* <div className="flex items-center gap-space-xs font-label-mono text-label-mono text-outline uppercase tracking-wider">
-          <span className="inline-block w-1.5 h-1.5 rounded-full bg-primary" />
-          <span>Obsidian Vault · Index /blogs</span>
-        </div> */}
+        {
+
+
+                 }
         <h1 className="font-headline-xl text-headline-xl text-on-surface tracking-tight">
           All Articles
         </h1>
-        {/* <p className="font-body-lg text-body-lg text-on-surface-variant max-w-[640px]">
-          A searchable collection of technical notes, vulnerability breakdowns,
-          and engineering writeups exported directly from my Obsidian vault.
-        </p> */}
+        {
+
+
+               }
         <div className="flex items-center gap-space-sm pt-space-xs font-label-mono text-label-mono text-outline">
           <span className="text-primary font-medium">
             {filtered.length} {filtered.length === 1 ? "article" : "articles"}

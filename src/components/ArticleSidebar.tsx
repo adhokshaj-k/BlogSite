@@ -52,7 +52,7 @@ export function ArticleSidebar({
 
   return (
     <>
-      {/* Top reading progress — always visible (Stitch design) */}
+      {                                                           }
       <div className="fixed top-14 left-0 right-0 z-30 h-[2px] bg-surface-container-low">
         <div
           className="h-full bg-primary transition-all duration-75"
@@ -60,7 +60,7 @@ export function ArticleSidebar({
         />
       </div>
 
-      {/* Desktop sticky sidebar */}
+      {                            }
       <aside className="hidden lg:block w-[260px] shrink-0 sticky top-20 space-y-space-lg">
         <div className="p-space-md bg-surface-container-low rounded-lg space-y-space-xs">
           <div className="flex items-center justify-between text-outline font-label-mono text-label-mono">
@@ -145,32 +145,32 @@ export function ArticleSidebar({
             </span>
             <span>{copied ? "Link Copied!" : "Copy article link"}</span>
           </button>
-          {/* <a
-            className="w-full flex items-center gap-2 px-2.5 py-1.5 rounded hover:bg-surface-container text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm transition-colors text-left"
-            href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(`${title} by Adhokshaj Kulkarni`)}`}
-            rel="noreferrer"
-            target="_blank"
-          >
-            <span className="material-symbols-outlined text-[16px] text-secondary">
-              share
-            </span>
-            <span>Share to network</span>
-          </a> */}
+          {
+
+
+
+
+
+
+
+
+
+                 }
         </div>
 
-        {/* <div className="p-space-md bg-surface-container-lowest rounded-lg font-label-mono text-label-mono text-outline space-y-1">
-          <div className="flex items-center gap-1.5 text-on-surface-variant font-medium">
-            <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-            <span>Obsidian Publish Core v1.7</span>
-          </div>
-          <div>
-            Vault: <span className="text-on-surface">adhokshaj-cybersec</span>
-          </div>
-          <div>
-            Encoding:{" "}
-            <span className="text-on-surface">UTF-8 / Strict CommonMark</span>
-          </div>
-        </div> */}
+        {
+
+
+
+
+
+
+
+
+
+
+
+                 }
       </aside>
     </>
   );

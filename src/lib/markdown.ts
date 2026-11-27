@@ -18,7 +18,7 @@ export type TocItem = {
   index: number;
 };
 
-/** Convert Obsidian callouts to HTML before parsing */
+
 function preprocessCallouts(markdown: string): string {
   const lines = markdown.split("\n");
   const out: string[] = [];

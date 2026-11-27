@@ -26,10 +26,6 @@ The environment was divided into three security zones:
 
 The main objective was to implement controlled communication between these zones using pfSense and verify that the firewall behaved as intended.
 
-> 📸 **[SCREENSHOT 1 — INSERT FINAL LAB TOPOLOGY HERE]**
-> 
-> Show the complete VMware lab with the five VMs and the WAN/LAN/DMZ connections.
-
 ---
 
 ## 1. Lab Architecture

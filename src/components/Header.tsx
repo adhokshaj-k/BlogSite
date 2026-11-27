@@ -79,11 +79,11 @@ export function Header({ posts }: Props) {
                 </span>
               </button>
               <ThemeToggle />
-              {/* <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
-                <span className="material-symbols-outlined text-on-primary text-[18px]">
-                  person
-                </span>
-              </div> */}
+              {
+
+
+
+                       }
             </div>
           </div>
         </div>
