@@ -73,10 +73,6 @@ Web Server : 10.20.20.10
 
 The database was kept inside the LAN rather than the DMZ because it represents an internal resource that should not be directly exposed to external-facing systems.
 
-> 📸 **[SCREENSHOT 2 — INSERT NETWORK/IP CONFIGURATION HERE]**
-> 
-> Show the relevant VMware network adapters and/or pfSense interface configuration demonstrating WAN, LAN and DMZ.
-
 ---
 
 ## 2. Why WAN, LAN and DMZ?
@@ -141,14 +137,6 @@ DMZ
 Nginx
 ```
 
-> 📸 **[SCREENSHOT 3 — INSERT WEB SERVER CONFIGURATION HERE]**
-> 
-> Show the Ubuntu Web Server IP configuration and its connection to the DMZ.
-
-> 📸 **[SCREENSHOT 4 — INSERT NGINX RUNNING HERE]**
-> 
-> Show `systemctl status nginx` and/or `curl http://10.20.20.10` demonstrating that Nginx is running.
-
 ---
 
 ## 4. Deploying the Internal Database
@@ -175,10 +163,6 @@ The database represents an internal application resource that should only be rea
 
 This provides a useful scenario for testing whether a compromised DMZ system could move toward an internal database.
 
-> 📸 **[SCREENSHOT 5 — INSERT DATABASE SERVER HERE]**
-> 
-> Show the Ubuntu database server, its LAN IP address, and MySQL service running.
-
 ---
 
 ## 5. Configuring pfSense Firewall Policies
@@ -200,10 +184,6 @@ Action       : ALLOW
 The idea was to permit the required service without automatically exposing every service running on the server.
 
 Other policies were used to restrict unnecessary or dangerous communication, including SSH access and traffic originating from the DMZ toward internal resources.
-
-> 📸 **[SCREENSHOT 6 — INSERT PFSENSE FIREWALL RULES HERE]**
-> 
-> Show the LAN and DMZ/OPT1 firewall rules. Make sure the rule descriptions, source, destination and ports are visible.
 
 ---
 
@@ -227,10 +207,6 @@ curl http://10.20.20.10
 
 The purpose of these tests was to verify actual network behavior rather than relying only on the firewall configuration displayed in the GUI.
 
-> 📸 **[SCREENSHOT 7 — INSERT LAN → DMZ HTTP SUCCESS HERE]**
-> 
-> Show the successful `nc` test for TCP port 80 and/or the `curl` response.
-
 ---
 
 ## 7. Testing Blocked Traffic
@@ -250,12 +226,6 @@ The result helped identify whether an existing broad firewall policy was allowin
 This reinforced an important security lesson:
 
 > A rule being configured does not automatically prove that the overall firewall policy behaves as expected.
-
-Firewall rules need to be tested against the actual traffic path.
-
-> 📸 **[SCREENSHOT 8 — INSERT BLOCKED SSH TEST HERE]**
-> 
-> Show the final failed/blocked TCP/22 test after the restrictive rule is correctly positioned above any broader allow rule.
 
 ---
 
@@ -277,10 +247,6 @@ DMZ → LAN
 This reduces the risk of lateral movement if the web server is compromised.
 
 For example, the DMZ web server should not be able to directly initiate unauthorized connections toward internal systems such as the database.
-
-> 📸 **[SCREENSHOT 9 — INSERT DMZ → LAN BLOCK TEST HERE]**
-> 
-> Show a test from the Web Server attempting to reach the LAN client/database and the resulting blocked connection.
 
 ---
 
@@ -318,10 +284,6 @@ Review firewall logs
 Compare expected vs actual behavior
 ```
 
-> 📸 **[SCREENSHOT 10 — INSERT NMAP RESULTS HERE]**
-> 
-> Show the Nmap output against `10.20.20.10`, including the tested ports and their states.
-
 ---
 
 ## 10. Firewall Log Validation
@@ -331,14 +293,6 @@ Connectivity tests tell us whether traffic succeeded or failed, but firewall log
 I used the pfSense firewall logs to review blocked connections and verify that traffic matched the intended security policies.
 
 This is important because a security control should be **observable and verifiable**, not simply configured and assumed to work.
-
-> 📸 **[SCREENSHOT 11 — INSERT PFSENSE FIREWALL LOG HERE]**
-> 
-> Show a blocked connection in:
-> 
-> `Status → System Logs → Firewall`
-> 
-> Ideally, show the source IP, destination IP, protocol and blocked action.
 
 ---
 
@@ -463,10 +417,6 @@ Database Isolation
 Security Testing
 Network Troubleshooting
 ```
-
-> 📸 **[SCREENSHOT 12 — INSERT FINAL LAB OVERVIEW HERE]**
-> 
-> Your strongest final screenshot. Show the complete five-VM environment or topology and make this the main visual of the blog.
 
 ---
 
